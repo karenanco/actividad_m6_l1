@@ -33,7 +33,7 @@
 | Concepto tradicional (MVC)  | Nombre en Django (MTV) | Funcion |
 | ----------------------------| -----------------------|-------- |
 | Model | Model | Define la estructura de los datos y reglas de la base de datos.|
-| View | Template| Define cómo se ´presentan los datos al   usuario.|
+| View | Template| Define cómo se presentan los datos al usuario.|
 | Controller| View | Contiene la lógica de negocio; interactúa con el modelo y elige Template.                           |
 
 * __Enrutador de Django:__
